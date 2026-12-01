@@ -10,6 +10,7 @@ M.Sc. Semiconductor Process Engineering with 15+ years of engineering experience
 
 Novel Systems Engineering is my consulting and product development practice, specializing in novel hardware and systems integration. The current flagship project is a dual lidar array for maritime applications.
 
+**Website:** [https://novelsystems.me/](https://novelsystems.me/)
 **Repo:** [NovelSystems/novelsystems.github.io](https://github.com/NovelSystems/novelsystems.github.io)
 
 ---
@@ -29,6 +30,7 @@ Building proof-of-concept with Raspberry Pi + camera hardware to validate the co
 * **Coalition Partners:** Journalism organizations, fact-checking groups (e.g., RSF, NPPA, IFCN, CPJ, Bellingcat)
 * **Funding:** Assembling grant applications to Mozilla, Craig Newmark Philanthropies, Knight Foundation
 
+**Website:** [https://birthmarkstandard.org/](https://birthmarkstandard.org/)
 **Repo:** [Birthmark-Standard/Birthmark](https://github.com/Birthmark-Standard/Birthmark)
 
 ---
